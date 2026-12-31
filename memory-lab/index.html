@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Память · макеты A/B/C</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="mark">C</div>
+    <div class="brand">Cortex · Простои СМД</div>
+    <div class="crumb" id="crumb">5.2 · память · макет A</div>
+    <div class="sp"></div>
+    <span class="tag" id="modeTag">макет</span>
+    <button class="btn ghost sm" id="jsonTop">JSON</button>
+  </header>
+  <aside class="side">
+    <div class="grp">разделы</div>
+    <div class="navitem"><b>5.1</b> Онтология</div>
+    <div class="navitem on"><b>5.2</b> Память</div>
+    <div class="grp">быстрый доступ</div>
+    <div class="navitem" style="color:var(--muted)">Темы</div>
+    <div class="navitem" style="color:var(--muted)">Сущности</div>
+    <div class="navitem" style="color:var(--muted)">Время</div>
+    <div class="navitem" style="color:var(--muted)">Связи</div>
+    <div style="margin-top:14px;padding:10px 8px;border-top:1px solid var(--line);font-size:11px;color:var(--dim);line-height:1.55">
+      Один реестр записей.<br>Людям — читать и искать.<br>Роботам — JSON и стабильные id.
+    </div>
+  </aside>
+  <main class="main" id="main"></main>
+</div>
+<div class="labbar">
+  <b>макет</b>
+  <button data-v="a">A · полка знаний</button>
+  <button data-v="b">B · карта связей</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
